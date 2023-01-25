@@ -21,3 +21,34 @@
 `%post_categories%` : Comma-separated Post Categories (if exists)
 
 `%comment_count%` : Post Comment Count
+
+---
+### Email Notification Template Tags:
+
+`%author_name%` : Author Name Before Edit
+
+`%modified_author_name%` : Author Name After Edit
+
+`%post_title%` : Post Title Before Edit
+
+`%post_type%` : Post Type
+
+`%current_time%` : Current Timestamp (with translation)
+
+`%site_name%` : Website Name
+
+`%site_url%` : Website URL
+
+`%post_link%` : Post Public Link
+
+`%post_edit_link%` : Post Direct Edit Link
+
+`%post_type%` : Post Type
+
+`%post_type%` : Post Type
+
+`%post_link%` : Post Permalink
+
+`%admin_email%` : Email Addresss (from General Settings)
+
+`%post_diff%` : Differences (Post Before vs Post After)
